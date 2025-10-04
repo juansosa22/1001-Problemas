@@ -1,0 +1,14 @@
+public class PerimetroCirculo {
+    public static void main(String[] args) {
+        // Definir el radio directamente
+        double radio = 5.0; // podés cambiarlo
+        
+        // Calcular el perímetro usando la fórmula P = 2 * π * r
+        double perimetro = 2 * Math.PI * radio;
+        
+        // Mostrar el resultado
+        System.out.println("Radio: " + radio);
+        System.out.println("El perímetro del círculo es: " + perimetro);
+    }
+}
+

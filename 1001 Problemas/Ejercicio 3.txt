@@ -1,0 +1,2 @@
+En java las variables almacenan datos de distintos tipos - números o textos, declarados por tipo y nombre; int edad = 14;
+Su modificación depende del algoritmo al igual que su uso. 

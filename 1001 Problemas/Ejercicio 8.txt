@@ -1,0 +1,17 @@
+public class ProductoArreglo {
+
+    // Método recursivo que calcula el producto de los elementos
+    public static int producto(int[] arreglo, int indice) {
+        if (indice == arreglo.length) {
+            return 1; // Caso base: multiplicar por 1 no altera el producto
+        }
+        return arreglo[indice] * producto(arreglo, indice + 1);
+    }
+
+    public static void main(String[] args) {
+        int[] numeros = {2, 3, 4};
+        int resultado = producto(numeros, 0);
+        System.out.println("El producto de los elementos es: " + resultado);
+    }
+}
+

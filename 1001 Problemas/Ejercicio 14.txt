@@ -1,0 +1,1 @@
+Usar las variables solo donde se necesitan hace que el código sea más fácil de entender y evita confusiones.

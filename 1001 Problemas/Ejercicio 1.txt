@@ -1,0 +1,1 @@
+Puede usar Collections.sort(lista, comparator) pasando un Comparator para personalizar el orden, o implementar manualmente QuickSort sobre el ArrayList, usando compareTo() o un Comparator para definir la comparación.

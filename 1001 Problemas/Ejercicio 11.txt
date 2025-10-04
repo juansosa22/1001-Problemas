@@ -1,0 +1,17 @@
+public class MinimoArreglo {
+    public static void main(String[] args) {
+        // Definir el arreglo directamente
+        int[] arreglo = {45, 12, 78, 3, 56, 7, 90};
+
+        // Encontrar el mínimo
+        int minimo = arreglo[0];
+        for (int i = 1; i < arreglo.length; i++) {
+            if (arreglo[i] < minimo) {
+                minimo = arreglo[i];
+            }
+        }
+
+        // Mostrar resultado
+        System.out.println("El número mínimo en el arreglo es: " + minimo);
+    }
+}

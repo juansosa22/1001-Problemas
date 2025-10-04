@@ -1,0 +1,3 @@
+Usando expresiones matemáticas: usando operadores como +, -, *, / y %.
+
+Calculan valores y retornan resultados. También se pueden usar bucles 

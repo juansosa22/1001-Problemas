@@ -1,0 +1,2 @@
+Java es un lenguaje más lento, pero sigue siendo útil por su facilidad de uso y rendimiento razonable. Su desempeño es suficiente para la mayoría de aplicaciones modernas. El ensamblador se usa cuando se necesita mayor control y velocidad sobre el software.
+

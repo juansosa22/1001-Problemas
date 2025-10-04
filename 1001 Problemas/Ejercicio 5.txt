@@ -1,0 +1,4 @@
+En java se encuentra el recolector de basura - que libera memoria, hay que: eliminar referencias innecesarias (obj = null) y limpiar colecciones (lista.clear()). Limitar el alcance de las variables y usar locales cuando sea posible ayuda al GC. Estas buenas prácticas facilitan su uso responsable. 
+
+
+Un intérprete es un programa que ejecuta un código, es un lenguaje de programación en línea, diferente a un compilador que lo hace de una sola vez. 

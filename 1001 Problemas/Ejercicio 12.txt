@@ -1,0 +1,10 @@
+try → bloque donde puede ocurrir el error.
+
+catch → bloque que captura y maneja la excepción.
+
+throw → lanza una excepción de manera manual dentro de un método.
+
+throws → se declara en la firma de un método para indicar que puede lanzar excepciones.
+
+finally → bloque que siempre se ejecuta (limpieza de recursos).
+
