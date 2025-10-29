@@ -1,0 +1,65 @@
+¿Qué clases reemplazan a fopen() en Java y cómo se abre un archivo usando FileReader o FileOutputStream?
+
+En C fopen () abre archivos con un puntero, mientras que en Java se usan flujos (FileReader, FileWriter, FileInputStream, FileOutputStream) que se cierran con close().
+
+
+Un programador escribe muchos datos. ¿Cómo puede usar BufferedWriter o PrintWriter para escribir eficientemente en archivos grandes en Java?
+
+Puede envolver un FileWriter en un BufferedWriter o usar PrintWriter para escribir en memoria primero y luego volcar al archivo, reduciendo accesos directos y mejorando eficiencia en archivos grandes.
+
+
+Un equipo quiere ordenar y filtrar tareas según prioridad. ¿Cómo pueden estructurar sus clases y aplicar condicionales eficientemente?
+
+Crear una clase Tarea con prioridad, guardar las tareas en una lista, y usar un comparador para ordenar y condicionales (if) para filtrar según la prioridad.
+
+
+
+Mario ha implementado una lista dinámica en Java. ¿Cómo puede mejorar el rendimiento usando estructuras como LinkedList o ArrayList, según el tipo de acceso que necesita?
+
+Si necesita acceso rápido por índice, usar ArrayList; si realiza muchas inserciones o eliminaciones en medio de la lista, usar LinkedList para mejorar el rendimiento.
+
+
+No entiendo la diferencia entre una variable y una constante. ¿Me puedes explicar?
+
+Una variable puede cambiar su valor durante la ejecución del programa, mientras que una constante tiene un valor fijo que no puede modificarse una vez definido.
+
+
+Crea una clase Alumno con materias y notas. Calcula el promedio de un alumno específico.
+
+import java.util.HashMap;
+import java.util.Map;
+
+class Alumno {
+    String nombre;
+    Map<String, Double> materiasNotas;
+
+    public Alumno(String nombre) {
+        this.nombre = nombre;
+        this.materiasNotas = new HashMap<>();
+    }
+
+    // Agregar materia y nota
+    public void agregarNota(String materia, double nota) {
+        materiasNotas.put(materia, nota);
+    }
+
+    // Calcular promedio
+    public double calcularPromedio() {
+        double suma = 0;
+        for (double nota : materiasNotas.values()) {
+            suma += nota;
+        }
+        return materiasNotas.size() > 0 ? suma / materiasNotas.size() : 0;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Alumno alumno1 = new Alumno("Juan");
+        alumno1.agregarNota("Matemáticas", 8.5);
+        alumno1.agregarNota("Historia", 7.0);
+        alumno1.agregarNota("Física", 9.0);
+
+        System.out.println("Promedio de " + alumno1.nombre + ": " + alumno1.calcularPromedio());
+    }
+}
